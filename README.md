@@ -1,5 +1,7 @@
 # MeshLLM tray
 
+> This repository has moved to [Mesh-LLM/mesh-llm-tray](https://github.com/Mesh-LLM/mesh-llm-tray). Releases and changes happen there; this copy is archived.
+
 A Windows notification-area icon for a local [MeshLLM](https://github.com/Mesh-LLM/mesh-llm) node, for people who installed it with `install.ps1` and would rather not keep a terminal open.
 
 <img width="414" height="409" alt="image" src="https://github.com/user-attachments/assets/2d39e7f6-3e98-47b9-8f5c-9839f71e53c0" />
